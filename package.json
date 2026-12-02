@@ -1,0 +1,51 @@
+{
+  "name": "@inkredabull/dom-drift-guardian",
+  "version": "0.1.0",
+  "description": "Structural-invariant DOM drift detection, resilient browser-automation primitives, and regression fixture runner for third-party frontends",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dom",
+    "drift",
+    "browser-automation",
+    "structural-invariants",
+    "playwright",
+    "regression-testing",
+    "selectors"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/inkredabull/dom-drift-guardian.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "type-check": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
